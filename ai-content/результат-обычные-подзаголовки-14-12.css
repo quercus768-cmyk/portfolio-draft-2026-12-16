@@ -1,0 +1,67 @@
+.content-result .result-kicker{display:flex;align-items:center;gap:.45em;font-size:15px;font-weight:700;letter-spacing:.08em;color:#eef2ff;margin:0 0 18px}
+.content-result .result-kicker span,.content-result .result-number{color:#ffd18a}
+.content-result .result-kicker::after{content:"";width:54px;height:1px;margin-left:12px;background:linear-gradient(90deg,#ffdfa5,transparent)}
+.content-result h2{margin-bottom:12px}
+.content-result .result-lead{max-width:1100px;color:#d4d9e8;font-size:clamp(17px,1.4vw,21px);line-height:1.5;margin:0 0 28px}
+.content-result .result-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(25px,4vw,68px)}
+.content-result .result-visual{min-width:0}
+.content-result .result-visual img{display:block;width:100%;height:auto;mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 55%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 55%,transparent 100%)}
+.content-result .result-list{list-style:none;padding:0;margin:0}
+.content-result .result-list li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;padding:15px 0;border-bottom:1px solid rgba(216,225,245,.32)}
+.content-result .result-number{font-size:clamp(22px,2vw,29px);line-height:1.2;font-weight:600;border-right:1px solid #d5ab70}
+.content-result .result-list h3{font-size:clamp(18px,1.4vw,22px);line-height:1.25;color:#f6f7fc;margin:0 0 4px}
+.content-result .result-list p{font-size:16px;line-height:1.45;color:#d8ddeb;margin:0}
+.content-result .result-accent{border-left:3px solid #e8ba75;padding-left:17px;margin:25px 0 12px;color:#ffd18a;font-size:clamp(18px,1.5vw,22px);font-weight:700;line-height:1.4}
+.content-result .result-note{font-size:14px;line-height:1.5;color:#b9c3d6;margin:0}
+@media(max-width:800px){.content-result .result-layout{grid-template-columns:1fr;gap:8px}.content-result .result-visual img{max-width:660px;margin:auto}.content-result .result-list li{grid-template-columns:48px minmax(0,1fr);gap:14px}.content-result .result-lead{margin-bottom:10px}}
+/* Типографика раздела: явные значения нужны из-за общих правил с !important. */
+main .content-result .result-kicker{font-family:Manrope,sans-serif;font-size:14px}
+main .content-result h2{font-family:Manrope,sans-serif;font-weight:400;font-size:clamp(32px,3.8vw,48px)!important;line-height:1.12}
+main .content-result .result-list h3{font-family:Manrope,sans-serif;font-size:22px!important;font-weight:600;line-height:1.3;margin:0 0 6px}
+html body main .content-result p.result-lead:not(#unused-typography){font-size:21px!important;line-height:1.5!important}
+html body main .content-result .result-list p:not(#unused-typography){font-size:20px!important;line-height:1.5!important}
+html body main .content-result p.result-accent:not(#unused-typography){font-size:20px!important;line-height:1.4!important}
+html body main .content-result p.result-note:not(#unused-typography){font-size:15px!important;line-height:1.5!important}
+@media(max-width:600px){main .content-result .result-list h3{font-size:20px!important}html body main .content-result p.result-lead:not(#unused-typography){font-size:19px!important}html body main .content-result p.result-accent:not(#unused-typography){font-size:19px!important}}
+
+@media(max-width:600px){html body main .content-result .result-list p:not(#unused-typography){font-size:18px!important}}
+
+/* Увеличиваем исходную композицию, мягко растворяя только края картинки. */
+@media(min-width:801px){
+ .content-result .result-visual img{width:122%;max-width:none;margin-left:-8%;}
+}
+.content-result .result-visual img{
+ -webkit-mask-image:radial-gradient(ellipse 52% 55% at 50% 50%,#000 55%,transparent 100%);
+ mask-image:radial-gradient(ellipse 52% 55% at 50% 50%,#000 55%,transparent 100%);
+}
+
+/* Композиция: иллюстрация и две равные колонки пунктов. */
+@media(min-width:1001px){
+ .content-result .result-layout{grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:clamp(20px,2.4vw,36px)}
+ .content-result .result-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:start}
+ .content-result .result-list li{grid-template-columns:38px minmax(0,1fr);gap:10px;height:100%;padding:14px 0}
+ .content-result .result-list li:nth-child(-n+3){grid-column:1}
+ .content-result .result-list li:nth-child(n+4){grid-column:2}
+ .content-result .result-list li:nth-child(3n+1){grid-row:1}
+ .content-result .result-list li:nth-child(3n+2){grid-row:2}
+ .content-result .result-list li:nth-child(3n){grid-row:3}
+ .content-result .result-number{font-size:22px}
+ .content-result .result-visual img{width:128%;margin-left:-17%}
+}
+@media(min-width:801px) and (max-width:1000px){
+ .content-result .result-layout{grid-template-columns:1fr;gap:12px}
+ .content-result .result-visual img{width:100%;max-width:640px;margin:auto}
+ .content-result .result-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+ .content-result .result-list li:nth-child(-n+3){grid-column:1}
+ .content-result .result-list li:nth-child(n+4){grid-column:2}
+ .content-result .result-list li:nth-child(3n+1){grid-row:1}
+ .content-result .result-list li:nth-child(3n+2){grid-row:2}
+ .content-result .result-list li:nth-child(3n){grid-row:3}
+}
+.content-result .result-accent{margin-top:30px}
+
+/* Подзаголовки соответствуют формату заголовка «Отдельные публикации». */
+main .content-result .result-list h3{font-family:Manrope,sans-serif;font-size:21px!important;line-height:1.3;font-weight:700;color:#ffd78b}
+@media(max-width:480px){main .content-result .result-list h3{font-size:19px!important}}
+
+main .content-result .result-list h3{font-weight:400}

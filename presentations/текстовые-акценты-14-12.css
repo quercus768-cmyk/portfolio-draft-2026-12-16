@@ -1,0 +1,9 @@
+/* Смысловой акцент только для перечисленных элементов страницы. */
+body.gd-pres:not(.gd-video) main { --pres-text-accent: #bda2f5; }
+body.gd-pres:not(.gd-video) main :is(#formats,#works,#process,#pricing) .section-kicker,
+body.gd-pres:not(.gd-video) #formats :is(.format-number,.format-card h3),
+body.gd-pres:not(.gd-video) #process :is(.pres-step-number,.pres-step h3),
+body.gd-pres:not(.gd-video) #pricing :is(.pres-price-number,.mp-p) {
+  color: var(--pres-text-accent) !important;
+}
+body.gd-pres:not(.gd-video) #process .pres-step p { color: #f0f7ff !important; }

@@ -1,0 +1,9 @@
+/* Шкала действующей главной: главная-08-12.css. Главная этот файл не подключает. */
+main h1{font-size:clamp(44px,6vw,88px)!important}
+main h2{font-size:clamp(32px,3.8vw,52px)!important}
+main h3{font-size:clamp(27px,2.4vw,34px)!important}
+main h4{font-size:clamp(21px,2vw,27px)}
+@media(max-width:760px){
+ main h1{font-size:clamp(40px,10vw,48px)!important}
+ main h2{font-size:clamp(30px,8vw,40px)!important}
+}

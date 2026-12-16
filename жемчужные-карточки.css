@@ -1,0 +1,14 @@
+﻿/* Общий жемчужный материал только для обычных карточек внутренних страниц. */
+html body main :is(.tile:not(.photo-step):not(.project-card),.source-block .ob-card,.source-block .pr-card,.source-block .mp-i,.source-block .a-card,.source-block .nv-card,.step-detail){
+ --pearl-accent:var(--accent,#37d5ff);
+ background:radial-gradient(ellipse at 100% 100%,color-mix(in srgb,var(--pearl-accent) 48%,transparent),transparent 53%),radial-gradient(ellipse at 0% 0%,#f8f2f7,transparent 58%),linear-gradient(135deg,#ede7ee,#c6c6d6 58%,#adb8ca)!important;
+ color:#091533!important;
+ border-color:color-mix(in srgb,var(--pearl-accent) 70%,#e7e1eb)!important;
+ box-shadow:inset 0 1px 3px #ffffffd9,inset 0 -1px 3px #ffffff80,0 4px 20px color-mix(in srgb,var(--pearl-accent) 16%,transparent)!important;
+}
+html body main :is(.tile:not(.photo-step):not(.project-card),.source-block .ob-card,.source-block .pr-card,.source-block .mp-i,.source-block .a-card,.source-block .nv-card,.step-detail) :is(h3,h4,p,li,dt,dd,.ob-num,.ob-tag,.pr-top,.pr-lab,.pr-time,.pr-desc,.pr-price,.pr-price a,.mp-t,.mp-p,.photo-num,.pres-step-number,.format-num){color:#091533!important}
+html body main :is(.tile:not(.photo-step):not(.project-card),.source-block .ob-card,.source-block .pr-card,.source-block .mp-i,.source-block .a-card,.source-block .nv-card,.step-detail) a:not(.primary-link):not(.btn){color:#123c61!important}
+html body main :is(.tile:not(.photo-step):not(.project-card),.source-block .ob-card,.source-block .pr-card,.source-block .mp-i,.source-block .a-card,.source-block .nv-card,.step-detail) :is(.pr-price,.mp-p,.ob-tag){border-color:#344c6b66}
+html body main .format-card .format-number{color:#16345a!important}
+html body main .format-card .format-art{border-color:#344c6b66}
+html body main .format-card .format-art svg{stroke:#465782;filter:drop-shadow(0 2px 3px #ffffff90)}

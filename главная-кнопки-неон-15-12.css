@@ -1,0 +1,36 @@
+/* Отдельная примерка кнопок главной по предоставленным образцам. */
+html body a.gd-button.gd-button {
+  border: 2px solid transparent !important;
+  border-radius: 12px !important;
+  background-origin: border-box !important;
+  background-clip: padding-box, border-box !important;
+  box-shadow: inset 0 2px 3px #ffffff9e, inset 0 -2px 5px #ffffff36,
+              -3px 1px 12px #00d9ff99, 3px 1px 12px #c52cff99 !important;
+}
+html body a.gd-button.gd-button--primary {
+  background-image: linear-gradient(160deg, #70f9ff 0%, #05c6fa 25%, #7d8dfc 55%, #c528f4 88%, #9a13ed 100%),
+                    linear-gradient(105deg, #a4ffff, #f8ffff 48%, #f7c7ff) !important;
+}
+html body a.gd-button.gd-button--secondary {
+  background-image: linear-gradient(160deg, #6bb5c7 0%, #3b5f80 24%, #283b60 57%, #373264 100%),
+                    linear-gradient(105deg, #55f3ff, #f5ffff 48%, #df9aff) !important;
+}
+html body a.gd-button.gd-button::before {
+  content: '';
+  position: absolute;
+  inset: 3px 4px auto;
+  width: auto;
+  height: 38%;
+  border-radius: 8px 8px 55% 25%;
+  background: linear-gradient(180deg, #ffffff92, #ffffff14);
+  opacity: .8;
+  transform: none;
+  animation: none;
+  pointer-events: none;
+}
+@media (hover:hover) {
+  html body a.gd-button.gd-button:hover {
+    box-shadow: inset 0 2px 4px #ffffffc0, -4px 1px 18px #00eaffc4, 4px 1px 18px #d43bffc4 !important;
+  }
+  html body a.gd-button.gd-button:hover::before { animation: none; }
+}

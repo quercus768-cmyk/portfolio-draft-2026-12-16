@@ -1,0 +1,23 @@
+/* Отдельная версия двух разделов страницы «Сайты». */
+body.gd-web #web-formats > .grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+body.gd-web #web-formats .format-card { position:relative; min-width:0; display:flex; flex-direction:column; padding:24px 26px 28px; border:1px solid rgba(205,226,242,.38); border-radius:12px; background:radial-gradient(ellipse 90% 65% at 12% 0%,rgba(205,226,242,.25),transparent 72%),radial-gradient(ellipse 80% 75% at 100% 100%,rgba(182,161,255,.13),transparent 76%),radial-gradient(ellipse 100% 80% at 48% 58%,rgba(14,32,63,.38),transparent 78%),linear-gradient(138deg,rgba(112,139,160,.44),rgba(53,76,103,.55) 44%,rgba(25,49,89,.72) 72%,rgba(77,111,145,.43)); box-shadow:inset 0 1px 0 rgba(235,240,255,.35),0 12px 30px rgba(0,0,0,.15); }
+body.gd-web #web-formats .format-number { position:static; color:var(--accent); font-size:14px; letter-spacing:.12em; }
+body.gd-web #web-formats .format-art { height:auto; aspect-ratio: 1.5; margin:0 0 20px; display:flex; align-items:center; justify-content:center; border-bottom:1px solid rgba(205,226,242,.3); }
+body.gd-web #web-formats .format-art img { display:block; width:100%; height:100%; object-fit:contain; }
+body.gd-web #web-formats .format-card h3 { color:var(--accent); margin:0 0 13px; font-size:clamp(23px,2vw,28px); line-height:1.2; }
+body.gd-web #web-formats .format-card p { color:#eff4ff; font-size:21px; line-height:1.45; margin:0; }
+body.gd-web #web-methods .methods-list { display:grid; gap:30px; }
+body.gd-web #web-methods .method { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(24px,5vw,75px); padding:0; }
+body.gd-web #web-methods .method:nth-child(2) .method-art { order:-1; }
+body.gd-web #web-methods .method-copy { max-width:540px; }
+body.gd-web #web-methods .method h3 { color:var(--accent); margin:0 0 16px; }
+body.gd-web #web-methods .method p { color:#eff4ff; font-size:21px; line-height:1.5; margin:0; }
+body.gd-web #web-methods .method-art img { display:block; width:100%; height:auto; }
+body.gd-web :is(#web-formats,#web-methods) .section-kicker { color:var(--accent); }
+body.gd-web :is(#web-formats,#web-methods) .section-title { color:#eff4ff; }
+body.gd-web main #web-formats .format-card { background:radial-gradient(ellipse 90% 65% at 12% 0%,rgba(205,226,242,.25),transparent 72%),radial-gradient(ellipse 80% 75% at 100% 100%,rgba(182,161,255,.13),transparent 76%),radial-gradient(ellipse 100% 80% at 48% 58%,rgba(14,32,63,.38),transparent 78%),linear-gradient(138deg,rgba(112,139,160,.44),rgba(53,76,103,.55) 44%,rgba(25,49,89,.72) 72%,rgba(77,111,145,.43)) !important; }
+body.gd-web main #web-formats .format-card h3 { color:var(--accent) !important; }
+body.gd-web main #web-formats .format-number { color:var(--accent) !important; }
+body.gd-web main #web-formats .format-card p { color:#eff4ff !important; }
+body.gd-web #web-methods .section-heading { margin-bottom:30px; }
+@media(max-width:800px){ body.gd-web #web-formats > .grid { grid-template-columns:1fr; } body.gd-web #web-formats .format-art { max-height:310px; } body.gd-web #web-methods .method { grid-template-columns:1fr; gap:12px; } body.gd-web #web-methods .method:nth-child(2) .method-art { order:0; } body.gd-web #web-methods .methods-list { gap:44px; } }

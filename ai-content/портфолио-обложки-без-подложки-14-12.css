@@ -1,0 +1,12 @@
+.content-portfolio .showcase > img {
+ display:block;
+ width:100%;
+ height:auto;
+ min-height:0;
+ object-fit:contain;
+ background:transparent;
+ border-radius:16px;
+}
+@media (min-width:851px) {
+ .content-portfolio .showcase { grid-template-rows:auto 1fr; }
+}

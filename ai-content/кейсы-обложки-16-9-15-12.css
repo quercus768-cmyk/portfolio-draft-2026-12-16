@@ -1,0 +1,10 @@
+.case-cover-169 { position:relative; width:100%; aspect-ratio:16 / 9; margin:0; overflow:hidden; border-radius:16px; }
+.case-cover-169 img { display:block; width:100%; height:100%; object-fit:cover; }
+.case-cover-169--coffee .case-cover-title { position:absolute; inset:0 auto 0 0; width:53%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#332112; text-shadow:0 1px 5px #fff9; }
+.case-cover-title .case-cover-kicker { font:600 clamp(7px,1vw,12px)/1.1 Arial,sans-serif; letter-spacing:.16em; color:#667448; white-space:nowrap; }
+.case-cover-title .case-cover-name { margin:.06em 0; font:italic clamp(24px,4.2vw,58px)/.95 Georgia,serif; color:#35200f; }
+.case-cover-title .case-cover-rule { width:52%; height:1px; margin:.2em 0 .4em; background:#748556; }
+.case-cover-title .case-cover-tagline { font:italic clamp(10px,1.35vw,18px)/1.05 Georgia,serif; color:#627348; }
+.content-portfolio .showcase > .case-cover-169 { align-self:start; }
+.case-hero .case-cover-169 { width:100%; }
+@media(max-width:700px){.case-cover-title .case-cover-kicker{font-size:clamp(7px,2vw,10px)}.case-cover-title .case-cover-name{font-size:clamp(24px,7vw,42px)}.case-cover-title .case-cover-tagline{font-size:clamp(10px,2.7vw,15px)}}

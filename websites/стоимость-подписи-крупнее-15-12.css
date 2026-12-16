@@ -1,0 +1,5 @@
+body.gd-web #web-pricing .pr-lab { font-size:16px; font-weight:700; line-height:1.4; max-width:none; }
+body.gd-web #web-pricing .pr-list h4 { font-size:17px; font-weight:700; line-height:1.4; }
+body.gd-web #web-pricing .pr-time { font-size:17px; }
+body.gd-web #web-pricing .pr-top { min-height:100px; }
+@media(max-width:850px) { body.gd-web #web-pricing .pr-top { min-height:0; } }

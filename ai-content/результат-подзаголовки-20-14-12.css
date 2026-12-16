@@ -1,0 +1,4 @@
+main .content-result .result-list h3 { font-size: 20px !important; }
+@media (max-width: 480px) {
+ main .content-result .result-list h3 { font-size: 20px !important; }
+}

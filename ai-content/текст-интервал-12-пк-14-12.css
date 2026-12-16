@@ -1,0 +1,10 @@
+/* Интервал текста страницы «Автоматизация контента» на компьютере. */
+@media (min-width: 801px) {
+ html body main .content-section p:not(#content-line-height):not(#content-line-height),
+ html body main .page-hero p:not(#content-line-height):not(#content-line-height),
+ html body main .cta p:not(#content-line-height):not(#content-line-height),
+ html body main .content-section li:not(#content-line-height):not(#content-line-height),
+ html body main .content-section .process-description:not(#content-line-height):not(#content-line-height) {
+  line-height: 1.2 !important;
+ }
+}

@@ -1,0 +1,21 @@
+@media (min-width: 1201px) {
+  html body main .case-intro:has(.photo-hero-art) {
+    grid-template-columns: minmax(0, .9433fr) minmax(0, 1fr) !important;
+    column-gap: 24px !important;
+  }
+  html body main .case-intro:has(.photo-hero-art) > .intro-copy {
+    align-self: start;
+    margin-top: 116px;
+  }
+  html body main .page-hero:has(img[src*="service-neurovideo"]) > div:first-child {
+    align-self: start;
+    margin-top: 128px;
+  }
+  html body main .case-intro .photo-hero-caption {
+    display: block !important;
+    width: 90%;
+    max-width: none;
+    margin: 18px 5% 0;
+    padding-top: 17px;
+  }
+}

@@ -1,0 +1,22 @@
+.case-film { grid-column:1 / -1; min-width:0; }
+.case-film__viewport { overflow:hidden; }
+.case-film__track { display:flex; width:max-content; animation:case-film-move 120s linear infinite; }
+.case-film__group { display:flex; gap:12px; padding-right:12px; }
+.case-film__image { display:block; height:210px; width:auto; max-width:none; border-radius:12px; }
+.case-film__item { position:relative; padding:0; border:0; background:none; cursor:zoom-in; border-radius:12px; }
+.case-film__item::before { content:''; position:absolute; z-index:1; right:17px; top:14px; width:15px; height:15px; border:2px solid white; border-radius:50%; filter:drop-shadow(0 1px 3px #000); pointer-events:none; }
+.case-film__item::after { content:''; position:absolute; z-index:1; right:13px; top:30px; width:10px; height:2px; background:white; transform:rotate(45deg); filter:drop-shadow(0 1px 3px #000); pointer-events:none; }
+.case-film__item:focus-visible { outline:3px solid #ffd78b; outline-offset:3px; }
+.case-film:hover .case-film__track, .case-film:focus-within .case-film__track, .case-film.is-paused .case-film__track { animation-play-state:paused; }
+.case-page .full-case-copy .case-list-intro { color:#ffd78b; }
+.case-film__dialog { max-width:min(94vw,1200px); max-height:94vh; padding:0; border:0; background:transparent; overflow:visible; }
+.case-film__dialog::backdrop { background:rgba(0,5,20,.9); }
+.case-film__dialog img { display:block; max-width:100%; max-height:85vh; width:auto; height:auto; border-radius:12px; }
+.case-film__nav { position:absolute; top:55%; transform:translateY(-50%); width:44px; height:44px; border:1px solid #fff9; border-radius:50%; color:#fff; background:#101a32d9; font:32px/1 sans-serif; cursor:pointer; }
+.case-film__prev { left:12px; }
+.case-film__next { right:12px; }
+.case-film__nav:focus-visible { outline:3px solid #ffd78b; outline-offset:3px; }
+.case-film__close { display:block; margin:0 0 10px auto; padding:8px 14px; color:#fff; background:#182545; border:1px solid #fff9; border-radius:8px; cursor:pointer; }
+@keyframes case-film-move { to { transform:translateX(-33.333333%); } }
+@media (max-width:700px) { .case-film__viewport { overflow-x:auto; overscroll-behavior-inline:contain; touch-action:pan-x pan-y; } .case-film__track { animation:none; } .case-film__group[aria-hidden] { display:none; } }
+@media (prefers-reduced-motion:reduce) { .case-film__viewport { overflow-x:auto; } .case-film__track { animation:none; } .case-film__group[aria-hidden] { display:none; } }

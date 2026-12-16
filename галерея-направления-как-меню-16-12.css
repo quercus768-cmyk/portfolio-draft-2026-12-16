@@ -1,0 +1,54 @@
+/* Переключатели галереи в цветах направлений, как в верхнем меню. */
+.page-main .services-section .services-navigation { gap: 0; }
+.page-main .services-section .services-navigation button {
+  --tab-color: #37d5ff;
+  color: var(--tab-color);
+  background: transparent;
+  border: 0;
+  border-right: 1px solid #395879;
+  border-radius: 0;
+  padding: 14px 18px;
+  text-decoration: none;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.page-main .services-section .services-navigation button:last-child { border-right: 0; }
+.page-main .services-section .services-navigation button:nth-child(2) { --tab-color: #b6a1ff; }
+.page-main .services-section .services-navigation button:nth-child(3) { --tab-color: #ffd78b; }
+.page-main .services-section .services-navigation button:nth-child(4) { --tab-color: #f3b1db; }
+.page-main .services-section .services-navigation button:nth-child(5) { --tab-color: #64e5d9; }
+.page-main .services-section .services-navigation button[aria-pressed="true"] {
+  color: var(--tab-color);
+  background: transparent;
+  text-decoration: underline;
+}
+@media (max-width: 850px) {
+  .page-main .services-section .services-navigation { justify-content: center; row-gap: 4px; }
+  .page-main .services-section .services-navigation button { padding: 10px 12px; }
+}
+
+/* Внешние границы соседних карточек остаются внутри окна галереи. */
+.page-main .services-section .service-hitarea[data-position="previous"] {
+  justify-self: start;
+  margin-left: 8px;
+  transform-origin: left center;
+  transform: scale(.82);
+}
+.page-main .services-section .service-hitarea[data-position="next"] {
+  justify-self: end;
+  margin-right: 8px;
+  transform-origin: right center;
+  transform: scale(.82);
+}
+@media (max-width: 700px) {
+  .page-main .services-section .service-hitarea[data-position="previous"],
+  .page-main .services-section .service-hitarea[data-position="next"] { transform: scale(.9); }
+}
+
+/* Одна разделительная линия после первого экрана. */
+html body main.page-main .gd-intro-zone .hero { min-height: 0; padding-bottom: 0 !important; }
+html body main.page-main .gd-intro-zone .hero-note { margin-bottom: 0 !important; }
+html body main.page-main .gd-intro-zone .task-section { border-top: 0; padding-top: 64px !important; }
+@media (max-width: 550px) {
+  html body main.page-main .gd-intro-zone .task-section { padding-top: 45px !important; }
+}

@@ -1,0 +1,4 @@
+html body main :is(.video-format-price, .package-price, .mp-p, .pr-price, .pr-price a) {
+  font-family: Manrope, sans-serif !important;
+  font-size: 24px !important;
+}

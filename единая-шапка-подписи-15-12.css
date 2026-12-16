@@ -1,0 +1,19 @@
+/* Единая шапка: тот же открытый ряд, что на странице «Сайты». */
+html body header .directions{gap:0;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;padding:0;margin:0;background:transparent;border:0;border-top:1px solid #9ed6ec50;border-radius:0;overflow:visible}
+html body header .directions a{display:flex;align-items:center;justify-content:center;min-height:0;padding:16px 6px;border:0;border-radius:0;background:transparent;text-align:center;text-decoration:none;font-size:16px;font-weight:400;line-height:1.4}
+html body header .directions a span{display:inline;padding:0;border:0;border-radius:0;background:transparent;color:inherit!important;opacity:1;font:inherit}
+html body header .directions a:nth-child(1){color:#37d5ff!important}
+html body header .directions a:nth-child(2){color:#ffd78b!important}
+html body header .directions a:nth-child(3){color:#bda2f5!important}
+html body header .directions a:nth-child(4){color:#f3b1db!important}
+html body header .directions a:nth-child(5){color:#64e5d9!important}
+html body header .directions a[aria-current=page]{box-shadow:inset 0 -2px currentColor}
+html body header .brand span{color:#37d5ff!important}
+html body main .page-hero .hero-sign span,html body main .case-intro .photo-hero-caption{display:inline!important;color:var(--hero-sign-accent,var(--accent))!important;font-size:20px!important}
+.automation-hero-art{margin:0;min-width:0}
+.automation-hero-art img{display:block;width:100%;height:auto}
+html body main .page-hero .automation-hero-sign.automation-hero-sign.automation-hero-sign{display:block;margin:18px 5% 0;padding-top:17px;border-top:1px solid #9ed6ec50;color:#ffd78b!important;font-size:20px!important;line-height:1.4}
+@media(min-width:851px){html body header.site-head .directions{display:grid}}
+@media(min-width:1201px){html body header.header .directions{display:grid}}
+@media(max-width:850px){html body header.site-head:not(.open) .directions{display:none}html body header.site-head.open .directions{display:flex;flex-direction:column;align-items:stretch}html body header.site-head.open .directions a{justify-content:flex-start}}
+@media(max-width:1200px){html body header.header .directions{display:none}}

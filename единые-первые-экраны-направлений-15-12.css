@@ -1,0 +1,32 @@
+@media (min-width: 1201px) {
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro) {
+    grid-template-columns: minmax(0, .9433fr) minmax(0, 1fr) !important;
+    column-gap: 24px !important;
+  }
+  html body:has(header .directions a[aria-current="page"]) main .page-hero > div:first-child {
+    align-self: start;
+    margin-top: 128px;
+  }
+  html body:has(header .directions a[aria-current="page"]) main .page-hero:has(.automation-hero-art) > div:first-child {
+    margin-top: 102px;
+  }
+  html body main .page-hero .automation-hero-art img {
+    max-height: none;
+    height: auto;
+  }
+  html body main .case-intro .photo-hero-caption { line-height: 1.2; }
+}
+
+/* Ритм обложек направлений: надзаголовок, заголовок, описание, действия. */
+html body:has(header .directions a[aria-current="page"]) main :is(.page-hero > div:first-child,.case-intro > .intro-copy) {
+  display:flex !important; flex-direction:column !important; justify-content:center !important; gap:0 !important;
+}
+html body:has(header .directions a[aria-current="page"]) main :is(.page-hero > div:first-child,.case-intro > .intro-copy) > :is(.eyebrow,.case-kicker) { margin:0 0 16px !important; }
+html body:has(header .directions a[aria-current="page"]) main :is(.page-hero > div:first-child,.case-intro > .intro-copy) > h1 { margin:0 0 24px !important; line-height:1.1 !important; }
+html body:has(header .directions a[aria-current="page"]) main :is(.page-hero > div:first-child,.case-intro > .intro-copy) > p:not(.eyebrow):not(.case-kicker) { margin:0 0 32px !important; line-height:1.5 !important; }
+html body:has(header .directions a[aria-current="page"]) main :is(.hero-actions,.photo-actions) { gap:16px 24px !important; }
+html body:has(header .directions a[aria-current="page"]) main .case-intro .case-tags { margin-top:-16px !important; margin-bottom:16px !important; }
+@media (min-width:1201px) {
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero > div:first-child,.case-intro > .intro-copy) { align-self:center !important; margin-top:0 !important; }
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero,.case-intro) > :is(.hero-art,.automation-hero-art,.photo-hero-art) { align-self:center !important; }
+}

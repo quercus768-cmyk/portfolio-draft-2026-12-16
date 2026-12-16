@@ -1,0 +1,10 @@
+.page-main .services-section .services-top-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 12px;
+}
+.page-main .services-section .services-top-navigation .services-controls { margin: 0; }
+.page-main .services-section .services-top-navigation .services-navigation { flex: 0 1 auto; }

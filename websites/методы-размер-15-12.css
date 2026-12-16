@@ -1,0 +1,4 @@
+body.gd-web #web-methods .method-art { width:85%; margin-inline:auto; }
+@media(max-width:550px) {
+  body.gd-web #web-methods .method-art { width:min(85%,306px); }
+}

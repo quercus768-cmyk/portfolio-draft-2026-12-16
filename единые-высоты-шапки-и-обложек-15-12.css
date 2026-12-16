@@ -1,0 +1,29 @@
+/* Одинаковая геометрия шапки и начала обложек на широком экране. */
+@media (min-width: 1201px) {
+  html body header :is(.head-top, .header-top) {
+    height: 76px !important;
+    min-height: 76px !important;
+  }
+  html body header .directions {
+    height: 71px !important;
+    min-height: 71px !important;
+  }
+  html body header .directions a { min-height: 70px !important; }
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro) {
+    min-height: 705px;
+    padding-top: 75px !important;
+    padding-bottom: 62px !important;
+  }
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro) :is(.hero-art, .automation-hero-art, .photo-hero-art) {
+    align-self: start;
+    margin-top: 0;
+  }
+  html body main .hero:has(.hero-art) {
+    min-height: 705px;
+    padding-top: 75px !important;
+    padding-bottom: 62px !important;
+  }
+}
+@media (max-width: 850px) {
+  html body header :is(.head-top, .header-top) { min-height: 76px !important; }
+}

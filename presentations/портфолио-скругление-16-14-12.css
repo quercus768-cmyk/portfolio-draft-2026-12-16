@@ -1,0 +1,2 @@
+body.gd-pres:not(.gd-video) #works .project-card,
+body.gd-pres:not(.gd-video) #works .pres-project-cover { border-radius: 16px; }

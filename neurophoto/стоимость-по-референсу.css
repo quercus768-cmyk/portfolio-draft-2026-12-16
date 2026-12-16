@@ -1,0 +1,32 @@
+.photo-page #pricing .case-section-head h2::after {
+  content: ""; display: block; width: 120px; height: 2px; margin-top: 20px;
+  background: linear-gradient(90deg, #f3b1db, transparent);
+  box-shadow: 0 0 9px #f3b1db88;
+}
+.photo-page #pricing .mp-g { display: grid; grid-template-columns: 1fr 1fr 1fr 1.2fr; gap: 0; }
+html body.photo-page #pricing .source-block .mp-i {
+  position: relative; display: flex; flex-direction: column; min-width: 0;
+  padding: 8px 26px 8px 28px; margin: 0; background: transparent !important;
+  border: 0; border-radius: 0 !important; box-shadow: none !important; color: #f0f7ff !important;
+}
+html body.photo-page #pricing .source-block .mp-i:first-child { padding-left: 0; }
+.photo-page #pricing .mp-i + .mp-i::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 1px;
+  background: linear-gradient(transparent, #f3b1db99 14%, #f3b1db99 86%, transparent);
+}
+.photo-page #pricing .mp-i .mp-top { padding: 0 0 24px; }
+html body.photo-page #pricing .mp-i .mp-t { color: #f0f7ff !important; font-size: clamp(26px, 2.2vw, 36px); line-height: 1.15; }
+html body.photo-page #pricing .mp-i .price-description { color: #e5ecfa !important; font-size: 21px; line-height: 1.35; margin: 16px 0 0; }
+html body.photo-page #pricing .mp-i .mp-p { color: #f3b1db !important; font-size: 34px; font-weight: 600; line-height: 1.1; border: 0; padding: 0; margin-top: auto; }
+.photo-page #pricing .mp-p::before { content: ""; display: block; width: 64px; height: 2px; margin-bottom: 20px; background: linear-gradient(90deg, #f3b1db, transparent); box-shadow: 0 0 8px #f3b1db88; }
+@media (max-width: 850px) {
+  .photo-page #pricing .mp-g { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 30px; }
+  html body.photo-page #pricing .source-block .mp-i:nth-child(3) { padding-left: 0; }
+  .photo-page #pricing .mp-i:nth-child(3)::before { display: none; }
+}
+@media (max-width: 550px) {
+  .photo-page #pricing .mp-g { grid-template-columns: 1fr; gap: 0; }
+  html body.photo-page #pricing .source-block .mp-i { padding: 24px 0; }
+  html body.photo-page #pricing .source-block .mp-i:first-child { padding-top: 0; }
+  .photo-page #pricing .mp-i + .mp-i::before, .photo-page #pricing .mp-i:nth-child(3)::before { display: block; top: 0; right: 0; bottom: auto; width: auto; height: 1px; background: linear-gradient(90deg, #f3b1db77, transparent); }
+}

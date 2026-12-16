@@ -1,0 +1,3 @@
+body.gd-video main #formats .video-formats-grid .video-format { background:radial-gradient(ellipse 90% 65% at 12% 0%,rgba(205,226,242,.25),transparent 72%),radial-gradient(ellipse 80% 75% at 100% 100%,rgba(182,161,255,.13),transparent 76%),radial-gradient(ellipse 100% 80% at 48% 58%,rgba(14,32,63,.38),transparent 78%),linear-gradient(138deg,rgba(112,139,160,.44),rgba(53,76,103,.55) 44%,rgba(25,49,89,.72) 72%,rgba(77,111,145,.43)) !important; border:1px solid #64e5d9 !important; }
+body.gd-video main #formats .video-format h3,body.gd-video main #formats .video-format-suitable span { color:#64e5d9 !important; }
+body.gd-video main #formats .video-format p,body.gd-video main #formats .video-format-time { color:#eff4ff !important; }

@@ -1,0 +1,2 @@
+@font-face { font-family:'Manrope лендинг'; src:url('../ai-content/manrope.ttf') format('truetype'); font-style:normal; font-weight:100 900; font-display:swap; }
+body.gd-web #web-pricing .pr-grid > .pr-card:nth-child(2) h3 { font-family:'Manrope лендинг',sans-serif; font-size:30px; font-weight:400; }

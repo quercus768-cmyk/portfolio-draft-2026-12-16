@@ -1,0 +1,26 @@
+/* Композиция по сохранённому первому экрану «Сайты». */
+html body main .page-hero:has(.automation-hero-art) .hero-actions { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+html body main .direction-hero-copy > :is(.eyebrow, .case-kicker) { margin: 0 0 16px !important; }
+html body main .direction-hero-copy > h1 { margin: 0 0 24px !important; line-height: 1.1 !important; }
+html body main .direction-hero-copy > p:not(.eyebrow):not(.case-kicker) { margin: 0 0 32px !important; line-height: 1.5 !important; }
+html body main :is(.page-hero, .case-intro) :is(.hero-art, .automation-hero-art, .photo-hero-art) img {
+  width: 80% !important; height: auto !important; max-height: none !important; margin-inline: auto;
+}
+@media (min-width: 1201px) {
+  html body main :is(.page-hero, .case-intro):has(.direction-hero-copy) { grid-template-rows: auto auto; align-content: center; }
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro):has(.direction-hero-copy) > div:first-child {
+    display: grid !important; grid-template-rows: subgrid; grid-row: 1 / 3; align-self: stretch !important; justify-content: stretch !important;
+  }
+  html body main .direction-hero-copy { align-self: start; }
+  html body main .direction-hero-copy > p:not(.eyebrow):not(.case-kicker) { margin-bottom: 0 !important; }
+  html body main :is(.hero-actions, .photo-actions, .direction-hero-action) { align-self: end; justify-self: start; }
+  html body main :is(.page-hero, .case-intro):has(.direction-hero-copy) > :is(.hero-art, .automation-hero-art, .photo-hero-art) {
+    display: grid; grid-template-rows: subgrid; grid-row: 1 / 3; align-self: stretch !important;
+  }
+  html body main :is(.page-hero, .case-intro):has(.direction-hero-copy) :is(.hero-art, .automation-hero-art, .photo-hero-art) img { align-self: center; }
+  html body main :is(.hero-sign, .automation-hero-sign, .photo-hero-caption) { align-self: end; }
+  html body main :is(.page-hero, .case-intro):has(.direction-hero-copy) > :is(div:first-child, .hero-art, .automation-hero-art, .photo-hero-art) { position: relative; top: -17px; }
+}
+@media (max-width: 650px) {
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro):has(.direction-hero-copy) { padding-top: 34px !important; }
+}

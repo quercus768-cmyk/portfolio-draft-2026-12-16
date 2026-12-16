@@ -1,0 +1,36 @@
+/* Дымчатое стекло карточек стоимости — тот же материал, что у форматов. */
+body.gd-pres:not(.gd-video) #pricing .mp-i {
+  --glass-accent: 182,161,255;
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  background: radial-gradient(ellipse 90% 65% at 12% 0%,rgba(205,226,242,.25),transparent 72%),radial-gradient(ellipse 80% 75% at 100% 100%,rgba(182,161,255,.13),transparent 76%),radial-gradient(ellipse 100% 80% at 48% 58%,rgba(14,32,63,.38),transparent 78%),linear-gradient(138deg,rgba(112,139,160,.44),rgba(53,76,103,.55) 44%,rgba(25,49,89,.72) 72%,rgba(77,111,145,.43)) !important;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 28px rgba(0,0,0,.22),0 -2px 18px rgba(205,226,242,.13),0 0 24px rgba(170,207,230,.08),inset 0 1px 5px rgba(235,240,255,.2),inset 0 0 30px rgba(205,226,242,.1);
+}
+body.gd-pres:not(.gd-video) #pricing .mp-i::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: linear-gradient(160deg,rgba(var(--glass-accent),.8) 0%,rgba(235,240,255,.75) 15%,rgba(205,226,242,.38) 42%,rgba(170,207,230,.27) 72%,rgba(205,226,242,.54) 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+body.gd-pres:not(.gd-video) #pricing .pres-price-number,
+body.gd-pres:not(.gd-video) #pricing .mp-p { color: #d4c8ff !important; }
+body.gd-pres:not(.gd-video) #pricing .mp-t,
+body.gd-pres:not(.gd-video) #pricing .mp-d { color: #f0f7ff !important; }
+body.gd-pres:not(.gd-video) #pricing .mp-p { border-color: rgba(212,200,255,.4); }
+
+/* Типографика надзаголовков — как на странице автоматизации, цвет страницы сохранён. */
+body.gd-pres:not(.gd-video) main .section-kicker {
+  font-family: 'Ysabeau Infant', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: .1em;
+}

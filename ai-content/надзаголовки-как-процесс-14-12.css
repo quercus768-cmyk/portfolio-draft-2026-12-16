@@ -1,0 +1,19 @@
+main .content-result .result-kicker,
+main .content-portfolio .portfolio-kicker,
+main #process .process-kicker,
+main .cta .content-contact-kicker {
+ display:block;
+ font-family:'Ysabeau Infant',sans-serif;
+ font-size:16px;
+ font-weight:400;
+ line-height:inherit;
+ letter-spacing:.1em;
+ color:#ffd78b;
+ margin:0 0 16px;
+}
+main .content-result .result-kicker span,
+main .content-portfolio .portfolio-kicker span,
+main .cta .content-contact-kicker span {color:inherit}
+main .content-result .result-kicker::after,
+main .content-portfolio .portfolio-kicker::after,
+main .cta .content-contact-kicker::after {content:none}

@@ -1,0 +1,5 @@
+@media (min-width: 801px) {
+ html body main .content-result p.result-note:not(#content-note-size):not(#content-note-size) {
+  font-size: 21px !important;
+ }
+}

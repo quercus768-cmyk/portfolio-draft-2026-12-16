@@ -1,0 +1,12 @@
+/* Финальная панель контактов страницы сайтов. */
+body.gd-web #web-contact.contact-panel{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.9fr) minmax(210px,.7fr);align-items:center;gap:26px;padding:48px;border:1px solid rgba(112,188,225,.55);border-radius:12px;background:radial-gradient(ellipse at 2% 0%,#2351a580,transparent 30%),radial-gradient(ellipse at 100% 100%,#7b48db55,transparent 28%),linear-gradient(110deg,#0b2555,#0b2856 60%,#0b214c);box-shadow:inset 0 1px 24px rgba(177,218,244,.08);color:#eff4ff}
+body.gd-web #web-contact .contact-copy,body.gd-web #web-contact .contact-actions{min-width:0}
+body.gd-web #web-contact .contact-copy h2{font-family:Manrope,sans-serif;font-size:clamp(30px,3vw,42px);line-height:1.16;margin:18px 0 22px;color:#eff4ff}
+body.gd-web #web-contact .contact-copy p:not(.section-kicker){font-size:21px;line-height:1.4;margin:0 0 18px;color:#eff4ff}
+body.gd-web #web-contact .section-kicker{color:var(--accent);margin:0}
+body.gd-web #web-contact .contact-art{width:100%;height:auto;display:block;object-fit:contain}
+body.gd-web #web-contact .contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+body.gd-web #web-contact .contact-actions>a:not(.gd-button){font-size:21px;color:var(--accent);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+body.gd-web #web-contact .contact-actions .gd-button{margin-bottom:8px;white-space:nowrap}
+@media(max-width:1000px){body.gd-web #web-contact.contact-panel{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);padding:36px}body.gd-web #web-contact .contact-actions{grid-column:1/-1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:18px 28px}}
+@media(max-width:650px){body.gd-web #web-contact.contact-panel{grid-template-columns:1fr;padding:28px 22px;gap:20px}body.gd-web #web-contact .contact-art{max-width:320px;margin:auto}body.gd-web #web-contact .contact-actions{grid-column:auto;flex-direction:column;align-items:flex-start}body.gd-web #web-contact .contact-copy h2{font-size:30px}}

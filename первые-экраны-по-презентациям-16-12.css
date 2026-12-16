@@ -1,0 +1,12 @@
+/* Ритм текста на странице сайтов: текст объединён в отдельный контейнер. */
+html body.gd-web #web-top .web-hero-copy > .eyebrow { margin: 0 0 16px !important; }
+html body.gd-web #web-top .web-hero-copy > h1 { margin: 0 0 24px !important; line-height: 1.1 !important; }
+html body.gd-web #web-top .web-hero-copy > p:not(.eyebrow) { margin: 0 0 32px !important; line-height: 1.5 !important; }
+
+/* На телефоне начало экрана и расстояние до изображения как в презентациях. */
+@media (max-width: 850px) {
+  html body:has(header .directions a[aria-current="page"]) main :is(.page-hero, .case-intro) {
+    padding-top: 40px !important;
+    gap: 26px !important;
+  }
+}

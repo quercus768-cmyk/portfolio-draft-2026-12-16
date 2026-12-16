@@ -1,0 +1,2 @@
+/* Единая читаемость основного текста; заголовки и элементы управления сохраняют свою иерархию. */
+html body main :is(p:not([class*="kicker"]):not([class*="eyebrow"]):not([class*="label"]),li,dd,dt,blockquote,figcaption){font-size:21px!important;line-height:1.2!important}

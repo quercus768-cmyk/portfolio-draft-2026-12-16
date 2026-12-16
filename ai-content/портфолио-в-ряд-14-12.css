@@ -1,0 +1,7 @@
+@media(min-width:851px){
+  .content-portfolio .portfolio-showcases{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  .content-portfolio .showcase{grid-template-columns:1fr;grid-template-rows:220px 1fr;min-width:0}
+  .content-portfolio .showcase>img{height:220px;min-height:0}
+  .content-portfolio .showcase-copy{padding:30px}
+  .content-portfolio .showcase-copy h3{font-size:clamp(27px,2.4vw,34px)}
+}

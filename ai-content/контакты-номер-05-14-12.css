@@ -1,0 +1,3 @@
+.cta .content-contact-kicker{display:flex;align-items:center;gap:.45em;font:700 14px/1.2 Manrope,sans-serif;letter-spacing:.08em;color:#eef2ff;margin:0 0 18px}
+.cta .content-contact-kicker span{color:#ffd18a}
+.cta .content-contact-kicker::after{content:"";width:54px;height:1px;margin-left:12px;background:linear-gradient(90deg,#ffdfa5,transparent)}

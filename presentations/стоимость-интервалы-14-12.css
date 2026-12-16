@@ -1,0 +1,3 @@
+/* Интервал текста и отступ после заголовков карточек стоимости. */
+body.gd-pres:not(.gd-video) #pricing .mp-d { line-height: 1.2; }
+body.gd-pres:not(.gd-video) #pricing .mp-t { margin-bottom: 24px; }

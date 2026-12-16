@@ -1,0 +1,13 @@
+/* На широком экране изображение обтекается текстом; цена остаётся внизу. */
+@media (min-width: 481px) {
+  body.gd-pres:not(.gd-video) #pricing .mp-i { display: flow-root; }
+  body.gd-pres:not(.gd-video) #pricing .pres-price-art {
+    display: block;
+    float: right;
+    width: 47%;
+    margin: 15px 0 8px 12px;
+    shape-outside: polygon(0 0, 100% 0, 100% 85%, 0 85%);
+  }
+  body.gd-pres:not(.gd-video) #pricing .pres-price-copy { display: block; }
+  body.gd-pres:not(.gd-video) #pricing .mp-p { clear: both; }
+}

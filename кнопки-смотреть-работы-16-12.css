@@ -1,0 +1,4 @@
+/* Фон кнопки по образцу первого экрана страницы «Сайты». */
+html body main a.gd-button.gd-button--secondary.gd-watch-work.gd-watch-work.gd-watch-work.gd-watch-work {
+  background: radial-gradient(ellipse at 2% 0%, #2351a580, transparent 30%), radial-gradient(ellipse at 100% 100%, #7b48db55, transparent 28%), linear-gradient(110deg, #0b2555, #0b2856 60%, #0b214c) !important;
+}

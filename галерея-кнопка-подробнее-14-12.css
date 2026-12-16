@@ -1,0 +1,10 @@
+.page-main .services-section .direction-card .direction-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 21px;
+  line-height: 1.2;
+}

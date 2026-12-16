@@ -1,0 +1,7 @@
+/* Основной текст. Подписи, надзаголовки, подзаголовки и кнопки сохраняют свои роли. */
+html body main p:not([class*="kicker"]):not([class*="eyebrow"]):not([class*="label"]):not([class*="note"]):not([class*="lead"]):not([class*="accent"]):not([class*="number"]):not([class*="caption"]):not(#site-text-21-exclusion),
+html body main li:not(:has(p, h1, h2, h3, h4)):not([class*="label"]):not([class*="number"]):not(#site-text-21-exclusion),
+html body main .process-description:not(#site-text-21-exclusion),
+html body main .mp-d:not(#site-text-21-exclusion),
+html body main dd:not(#site-text-21-exclusion),
+html body main blockquote:not(#site-text-21-exclusion){font-size:21px!important}

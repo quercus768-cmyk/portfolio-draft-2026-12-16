@@ -1,0 +1,72 @@
+/* Общие разделители между основными блоками страниц. */
+.gd-section-divider { display:block; width:min(1340px, calc(100vw - var(--поля-страницы, 48px))); max-width:100%; height:1px; margin:48px auto; padding:0; border:0; background:var(--accent, #37d5ff); opacity:.38; }
+body main > section { border-top:0 !important; }
+body.gd-web #web-faq .section-heading, body.gd-web #web-faq .section-heading :is(.section-kicker,.section-title) { text-align:left !important; }
+
+body main .full-case-section { border-top:0 !important; }
+
+/* Не менее 48 px от содержимого до линии; на телефоне — 32 px. */
+@media (max-width: 550px) { .gd-section-divider { margin-block:32px; } }
+/* Дополнительное пространство под ценой в карточках нейровидео. */
+body.gd-video main #formats .video-format { padding-bottom:29px; }
+@media (max-width: 550px) { body.gd-web #web-faq + .gd-section-divider { margin-bottom:40px; } }
+
+/* Единая геометрия карточек, витрин и панелей на рабочих страницах. */
+body main :is(.tile, .task-answer, .direction-card, .exhibit, .pricing-preview-card, .showcase, .pricing-package, .video-showcase, .glass-panel, .full-case-copy, .nf-series, .nf-rv > div, .mp-i, .om-four, .source-block .case, .source-block .step, .source-block .pr-card, .source-block .ob-card, .source-block .a-card, .source-block .nv-card) { border-radius:12px !important; }
+body main :is(.project-card .project-visual, .project-card .project-visual img) { border-radius:12px; }
+@media (min-width:851px) { body.gd-video main .page-index { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* Одинаковая высота основных кнопок на всём сайте. */
+html body a.gd-button.gd-button { width:250px !important; height:50px !important; min-height:50px !important; max-height:50px !important; padding:8px !important; }
+html body a.gd-button.gd-button .gd-button__label { white-space:nowrap; }
+@media (max-width:850px) { html body a.gd-button.gd-button { width:200px !important; } }
+html body header a.gd-button.gd-button:is(.header-cta,.nav-cta) { height:50px !important; min-height:50px !important; max-height:50px !important; }
+
+/* Ссылки на подробные страницы проектов: цвет направления и подчёркнутый текст. */
+body main .gd-project-link { display:inline-flex !important; align-items:center; gap:10px; width:auto !important; min-width:0 !important; max-width:100%; height:auto !important; min-height:0 !important; max-height:none !important; padding:0 !important; border:0 !important; border-radius:0 !important; background:none !important; box-shadow:none !important; color:var(--project-link-color, var(--accent, #37d5ff)) !important; font:600 20px/1.4 Manrope,sans-serif !important; text-align:left !important; text-decoration:none !important; }
+body main .gd-project-link__text { text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; }
+body main .gd-project-link__arrow { font-size:.9em; line-height:1; text-decoration:none; }
+body main :is(.exhibit.websites,[data-category="web"]) { --project-link-color:#37d5ff; }
+body main :is(.exhibit.content,[data-category="content"]) { --project-link-color:#ffd78b; }
+body main :is(.exhibit.presentation,[data-category="presentation"]) { --project-link-color:#b6a1ff; }
+body main :is(.exhibit.photo,[data-category="photo"]) { --project-link-color:#f3b1db; }
+body main :is(.exhibit.video,[data-category="video"]) { --project-link-color:#64e5d9; }
+@media (max-width:850px) { body main .gd-project-link { font-size:16px !important; } }
+html body.gd-pres:not(.gd-video) #works .pres-project-info .gd-project-link, html body.gd-pres:not(.gd-video) #works .pres-project-info .gd-project-link span { color:var(--project-link-color, #b6a1ff) !important; }
+
+/* Ссылки на проекты: шрифт основного текста, курсив 19 px. */
+html body main .gd-project-link, html body.gd-pres:not(.gd-video) #works .pres-project-info .gd-project-link { font-family:"Ysabeau Infant",sans-serif !important; font-size:19px !important; font-weight:400 !important; font-style:italic !important; }
+html body main .gd-project-link.gd-project-link.gd-project-link { font-size:19px !important; }
+
+/* Размер применяется к самой надписи внутри ссылки. */
+html body main .gd-project-link.gd-project-link .gd-project-link__text.gd-project-link__text { font-family:"Ysabeau Infant",sans-serif !important; font-size:19px !important; font-style:italic !important; font-weight:400 !important; }
+html body.gd-pres:not(.gd-video) #works .pres-project-info .pres-project-author { color:#eff4ff !important; }
+
+/* Под навигацией по странице оставляем воздух, но убираем отдельную линию. */
+main > nav:is(.page-index, .photo-index) + .gd-section-divider { visibility:hidden; }
+
+/* Отступ до линии считается от нижнего края содержимого или панели. */
+body main > section:has(+ .gd-section-divider):not(.glass-panel) { padding-bottom:0 !important; margin-bottom:0 !important; }
+body main > section.glass-panel:has(+ .gd-section-divider) { margin-bottom:0 !important; }
+
+/* Начало следующего раздела: как в блоке «03 / ПРЕЗЕНТАЦИЯ». */
+body main > .gd-section-divider:not(nav:is(.page-index, .photo-index) + .gd-section-divider) + section:not(.glass-panel) { margin-top:0 !important; padding-top:64px !important; }
+@media (max-width:550px) { body main > .gd-section-divider:not(nav:is(.page-index, .photo-index) + .gd-section-divider) + section:not(.glass-panel) { padding-top:45px !important; } }
+
+@media (max-width:550px) { body.gd-web main > .gd-section-divider + #web-contact { padding-top:37px !important; } }
+
+/* До внешнего края следующей панели — тот же простор, что до начала раздела. */
+body main > .gd-section-divider:has(+ section.glass-panel) { margin-bottom:112px; }
+@media (max-width:550px) { body main > .gd-section-divider:has(+ section.glass-panel) { margin-bottom:77px; } }
+
+/* Под навигацией нет разделителя и его пустого места. */
+body main > nav:is(.page-index, .photo-index) + .gd-section-divider { display:none; }
+body main > nav:is(.page-index, .photo-index) + .gd-section-divider + section { margin-top:0 !important; padding-top:80px !important; }
+@media (max-width:550px) { body main > nav:is(.page-index, .photo-index) + .gd-section-divider + section { padding-top:55px !important; } }
+
+/* От линии до внешнего края панели контактов, а не до её текста. */
+body main .gd-section-divider:has(+ section:is(.site-contact-panel,.contact-panel)) { margin-bottom:112px !important; }
+body main .gd-section-divider + section:is(.site-contact-panel,.contact-panel) { margin-top:0 !important; padding-top:48px !important; }
+@media (max-width:1000px) { body main .gd-section-divider + section:is(.site-contact-panel,.contact-panel) { padding-top:36px !important; } }
+@media (max-width:650px) { body main .gd-section-divider + section:is(.site-contact-panel,.contact-panel) { padding-top:28px !important; } }
+@media (max-width:550px) { body main .gd-section-divider:has(+ section:is(.site-contact-panel,.contact-panel)) { margin-bottom:77px !important; } }

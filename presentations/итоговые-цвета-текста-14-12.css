@@ -1,0 +1,18 @@
+/* Два цвета текста только на странице презентаций. */
+html body.gd-pres:not(.gd-video) {
+  --pres-text-main: #eff4ff;
+  --pres-text-accent-final: #bda2f5;
+}
+html body.gd-pres:not(.gd-video) :where(*) { color: var(--pres-text-main) !important; }
+html body.gd-pres:not(.gd-video) :is(.page-hero .eyebrow,.page-hero h1 span,.directions a[aria-current="page"],.page-index span),
+html body.gd-pres:not(.gd-video) main :is(#formats,#works,#pricing) .section-kicker,
+html body.gd-pres:not(.gd-video) #formats :is(.format-number,.format-card h3),
+html body.gd-pres:not(.gd-video) #works :is(.pres-project-info h3,.project-open),
+html body.gd-pres:not(.gd-video) #pricing :is(.pres-price-number,.mp-p) {
+  color: var(--pres-text-accent-final) !important;
+}
+html body.gd-pres:not(.gd-video) #works .project-open span { color: var(--pres-text-main) !important; }
+html body.gd-pres:not(.gd-video) main :is(#formats,#works,#pricing) .section-title,
+html body.gd-pres:not(.gd-video) #formats .format-card p,
+html body.gd-pres:not(.gd-video) #works .pres-project-info :is(p,strong),
+html body.gd-pres:not(.gd-video) #pricing :is(.mp-t,.mp-d) { color: var(--pres-text-main) !important; }

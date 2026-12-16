@@ -1,0 +1,27 @@
+.page-main .services-section .services-stage-frame { position: relative; padding-inline: 56px; }
+.page-main .services-section .services-stage-frame .services-side-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #EFF4FF;
+  border-radius: 50%;
+  background: #021037;
+  color: #EFF4FF;
+  font: inherit;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.page-main .services-section .services-stage-frame [data-service-prev] { left: 0; }
+.page-main .services-section .services-stage-frame [data-service-next] { right: 0; }
+.page-main .services-section .services-stage-frame .services-side-arrow:focus-visible { outline: 3px solid #EFF4FF; outline-offset: 3px; }
+@media (max-width: 700px) {
+  .page-main .services-section .services-stage-frame { padding-inline: 46px; }
+  .page-main .services-section .services-stage-frame .services-side-arrow { width: 40px; height: 40px; font-size: 24px; }
+}

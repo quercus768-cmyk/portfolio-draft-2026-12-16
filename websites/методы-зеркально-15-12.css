@@ -1,0 +1,15 @@
+body.gd-web #web-methods { position:relative; border-bottom:0; }
+body.gd-web #web-methods .methods-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2.5vw,36px); align-items:center; }
+body.gd-web #web-methods .method, body.gd-web #web-methods .method:first-child, body.gd-web #web-methods .method:last-child { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:12px; border:0; padding:0; }
+body.gd-web #web-methods .method-copy { min-height:0; max-width:none; }
+body.gd-web #web-methods .method-art { width:100%; margin:0; }
+body.gd-web #web-methods .method:nth-child(2) .method-art { order:-1; }
+@media(max-width:850px) {
+ body.gd-web #web-methods .methods-list { grid-template-columns:1fr; gap:24px; }
+ body.gd-web #web-methods .method, body.gd-web #web-methods .method:first-child, body.gd-web #web-methods .method:last-child { grid-template-columns:minmax(0,1fr) minmax(0,1fr); padding:0; }
+}
+@media(max-width:550px) {
+ body.gd-web #web-methods .method, body.gd-web #web-methods .method:first-child, body.gd-web #web-methods .method:last-child { grid-template-columns:1fr; gap:8px; }
+ body.gd-web #web-methods .method:nth-child(2) .method-art { order:0; }
+ body.gd-web #web-methods .method-art { width:min(100%,360px); margin:auto; }
+}

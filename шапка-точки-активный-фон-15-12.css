@@ -1,0 +1,43 @@
+/* Отдельная примерка шапки: компактная кнопка и цвет активного направления. */
+html body header a.gd-button.gd-button:is(.header-cta,.nav-cta) {
+  min-height: 42.5px !important;
+  height: 42.5px !important;
+  padding-block: 6px !important;
+}
+html body header .directions a[aria-current="page"] {
+  background: color-mix(in srgb, currentColor 12%, transparent) !important;
+  box-shadow: none !important;
+}
+@media (min-width: 1201px) {
+  html body header .directions a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px 6px 13px;
+    border: 0;
+  }
+  html body header .directions a::before {
+    content: '';
+    display: block;
+    width: 8px;
+    height: 8px;
+    flex: none;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  html body header .directions a:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 15px;
+    bottom: 13px;
+    right: 0;
+    width: 1px;
+    background: #9ed6ec50;
+  }
+}
+@media (min-width: 851px) and (max-width: 1200px) {
+  html body header.site-head .directions a { position: relative; flex-direction: column; gap: 8px; }
+  html body header.site-head .directions a::before { content: ''; width: 8px; height: 8px; flex: none; border-radius: 50%; background: currentColor; }
+  html body header.site-head .directions a:not(:last-child)::after { content: ''; position: absolute; top: 15px; bottom: 13px; right: 0; width: 1px; background: #9ed6ec50; }
+}

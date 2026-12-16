@@ -1,0 +1,16 @@
+/* Единая внешняя граница контента сайта; внутренние колонки могут быть уже. */
+:root { --ширина-контента: 1340px; --поля-страницы: 48px; }
+@media (max-width: 550px) { :root { --поля-страницы: 36px; } }
+body .wrap, body .container, body .page-main .services-section.container, body .exhibition.container {
+  width: min(var(--ширина-контента), calc(100% - var(--поля-страницы))) !important;
+  max-width: var(--ширина-контента) !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Панель «Обо мне» уже находится внутри общей границы. */
+body main .source-block .om-four { width: 100%; left: auto; transform: none; }
+body main .source-block .om-top { max-width: 1220px; margin-inline: auto; }
+/* Фоновые слои главной остаются ровно по ширине окна. */
+body .page-main :is(.services-section,.about-home,.process-home)::before {
+  inset-inline: calc((min(var(--ширина-контента), 100vw - var(--поля-страницы)) - 100vw) / 2);
+}
